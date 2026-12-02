@@ -1,5 +1,7 @@
 # Ghost Bus Tracker
 
+**How it was built:** Designed and directed by Aleksandrs Drozdovs, built with Claude Code.
+
 > **Status: offline since 2026-07-23.** This tracker ran from 2026-07-18 to
 > 2026-07-23 and stopped because the Oracle Cloud account hosting it was
 > terminated in July 2026. The last published data covers 2026-07-22: 4
